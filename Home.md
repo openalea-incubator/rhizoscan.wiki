@@ -12,3 +12,8 @@
   - VisuAlea
   - OpenAleaLab project
 
+* Roadmap
+  1. Large data analysis: see pando.lirmm.fr + doc
+    - Workflow: add RSML output, RSML analysis
+    - map, reduce 
+  2. Integrate RootEditor and widgets in the project
