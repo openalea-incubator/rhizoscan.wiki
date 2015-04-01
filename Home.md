@@ -17,3 +17,6 @@
     - Workflow: add RSML output, RSML analysis
     - map, reduce 
   2. Integrate RootEditor and widgets in the project
+
+Philippes requirements:
+![](https://github.com/VirtualPlants/rhizoscan/wiki/PN_rhizoscanlab_requirements.jpg)
