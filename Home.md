@@ -1,6 +1,6 @@
 # Coding Sprint on RhizoScan
 
-* RhizoScan usage Recipe by P. Nacry
+* RhizoScan usage Recipe by P. Nacry (see below)
 * Documentation (Python Code and Tutorial) by C. Godin J. Diener
   - Todo: Convert doc from Google Drive documentation
 * Installation 
@@ -18,5 +18,5 @@
     - map, reduce 
   2. Integrate RootEditor and widgets in the project
 
-Philippes requirements:
+Philippes usage recipe:
 ![](https://github.com/VirtualPlants/rhizoscan/wiki/PN_rhizoscanlab_requirements.jpg)
